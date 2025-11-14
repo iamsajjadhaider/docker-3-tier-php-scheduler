@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  # --- 1. Database Service (Persistence Tier) ---
+  db:
+    image: mysql:8.0
+    container_name: task-scheduler_db
+    env_file:
+      - .env
+    volumes:
+      # Creates a persistent named volume for the data
+      - db_data:/var/lib/mysql
+    restart: always
+
+  # --- 2. Web Service (Presentation Tier) ---
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: task-scheduler_web
+    env_file:
+      - .env
+    ports:
+      - "8080:80"
+    volumes:
+      # Mounts local code for live editing
+      - ./web:/var/www/html
+    depends_on:
+      - db
+    # DNS FIX (Runtime)
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    restart: always
+
+  # --- 3. Worker Service (Execution Tier) ---
+  worker:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: task-scheduler_worker
+    env_file:
+      - .env
+    volumes:
+      # Mounts local code
+      - ./web:/var/www/html
+      # *** FIX: Renamed log file to bypass the directory conflict ***
+      - ./scheduler_log.txt:/var/www/html/worker_log.txt 
+    depends_on:
+      - db
+    # DNS FIX (Runtime)
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    # Key command: Runs the Linux Cron Daemon
+    command: ["cron", "-f"]
+    restart: always
+
+volumes:
+  db_data:
+    name: task-scheduler_db_data

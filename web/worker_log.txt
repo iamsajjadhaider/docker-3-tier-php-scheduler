@@ -1,0 +1,250 @@
+/bin/sh: 1: root: not found
+[2025-11-14 06:40:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:40:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:41:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:41:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:42:02 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:42:02 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:43:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:43:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:44:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:44:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:45:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:45:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:46:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:46:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:47:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:47:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:47:40 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:47:40 UTC] WORKER: Found 1 tasks due for execution.
+[2025-11-14 06:47:40 UTC] WORKER: Executing Task #6 (Frequency: 5 min) for URL: https://creativewebnexus.com
+[2025-11-14 06:47:51 UTC] WORKER: Task #6 FAILED to reach URL. Execution time: 10294ms
+[2025-11-14 06:47:51 UTC] WORKER: Worker finished execution cycle.
+/bin/sh: 1: root: not found
+[2025-11-14 06:48:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:48:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:48:22 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:48:22 UTC] WORKER: Found 2 tasks due for execution.
+[2025-11-14 06:48:22 UTC] WORKER: Executing Task #6 (Frequency: 5 min) for URL: https://creativewebnexus.com
+[2025-11-14 06:48:33 UTC] WORKER: Task #6 FAILED to reach URL. Execution time: 10206ms
+[2025-11-14 06:48:33 UTC] WORKER: Executing Task #7 (Frequency: 5 min) for URL: https://alvidental.com/
+[2025-11-14 06:48:43 UTC] WORKER: Task #7 FAILED to reach URL. Execution time: 10505ms
+[2025-11-14 06:48:43 UTC] WORKER: Worker finished execution cycle.
+/bin/sh: 1: root: not found
+[2025-11-14 06:49:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:49:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:49:47 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:49:47 UTC] WORKER: Found 3 tasks due for execution.
+[2025-11-14 06:49:47 UTC] WORKER: Executing Task #6 (Frequency: 5 min) for URL: https://creativewebnexus.com
+[2025-11-14 06:49:57 UTC] WORKER: Task #6 FAILED to reach URL. Execution time: 10276ms
+[2025-11-14 06:49:57 UTC] WORKER: Executing Task #7 (Frequency: 5 min) for URL: https://alvidental.com/
+/bin/sh: 1: root: not found
+[2025-11-14 06:50:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:50:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:50:08 UTC] WORKER: Task #7 FAILED to reach URL. Execution time: 10492ms
+[2025-11-14 06:50:08 UTC] WORKER: Executing Task #8 (Frequency: 5 min) for URL: https://192.168.1.106:8080
+[2025-11-14 06:50:08 UTC] WORKER: Task #8 FAILED to reach URL. Execution time: 22ms
+[2025-11-14 06:50:08 UTC] WORKER: Worker finished execution cycle.
+/bin/sh: 1: root: not found
+[2025-11-14 06:51:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:51:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:52:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:52:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:53:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:53:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:54:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:54:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:54:07 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:54:07 UTC] WORKER: Found 3 tasks due for execution.
+[2025-11-14 06:54:07 UTC] WORKER: Executing Task #6 (Frequency: 5 min) for URL: https://creativewebnexus.com
+[2025-11-14 06:54:17 UTC] WORKER: Task #6 FAILED to reach URL. Execution time: 10231ms
+[2025-11-14 06:54:17 UTC] WORKER: Executing Task #7 (Frequency: 5 min) for URL: https://alvidental.com/
+[2025-11-14 06:54:27 UTC] WORKER: Task #7 FAILED to reach URL. Execution time: 10493ms
+[2025-11-14 06:54:27 UTC] WORKER: Executing Task #8 (Frequency: 5 min) for URL: https://192.168.1.106:8080
+[2025-11-14 06:54:27 UTC] WORKER: Task #8 FAILED to reach URL. Execution time: 13ms
+[2025-11-14 06:54:27 UTC] WORKER: Worker finished execution cycle.
+/bin/sh: 1: root: not found
+[2025-11-14 06:55:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:55:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:56:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:56:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:57:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:57:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+/bin/sh: 1: root: not found
+[2025-11-14 06:58:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:58:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user ''@'172.25.0.3' (using password: NO) in /var/www/html/worker.php:27
+Stack trace:
+#0 /var/www/html/worker.php(27): mysqli->__construct('db', '', Object(SensitiveParameterValue), '')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 27
+[2025-11-14 06:58:50 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:58:50 UTC] WORKER: Found 3 tasks due for execution.
+[2025-11-14 06:58:50 UTC] WORKER: Executing Task #6 (Frequency: 5 min) for URL: https://creativewebnexus.com
+[2025-11-14 06:59:00 UTC] WORKER: Task #6 FAILED. cURL Error: Resolving timed out after 3001 milliseconds. Time: 10112ms
+[2025-11-14 06:59:00 UTC] WORKER: Executing Task #7 (Frequency: 5 min) for URL: https://alvidental.com/
+/bin/sh: 1: root: not found
+
+[2025-11-14 06:59:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 06:59:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'user'@'172.25.0.3' (using password: YES) in /var/www/html/worker.php:30
+Stack trace:
+#0 /var/www/html/worker.php(30): mysqli->__construct('db', 'user', Object(SensitiveParameterValue), 'appdb')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 30
+[2025-11-14 06:59:11 UTC] WORKER: Task #7 FAILED. cURL Error: Resolving timed out after 3001 milliseconds. Time: 10491ms
+[2025-11-14 06:59:11 UTC] WORKER: Executing Task #8 (Frequency: 5 min) for URL: https://192.168.1.106:8080
+[2025-11-14 06:59:11 UTC] WORKER: Task #8 FAILED. cURL Error: TLS connect error: error:0A0000C6:SSL routines::packet length too long. Time: 4ms
+[2025-11-14 06:59:11 UTC] WORKER: Worker finished execution cycle.
+/bin/sh: 1: root: not found
+
+[2025-11-14 07:00:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 07:00:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'user'@'172.25.0.3' (using password: YES) in /var/www/html/worker.php:30
+Stack trace:
+#0 /var/www/html/worker.php(30): mysqli->__construct('db', 'user', Object(SensitiveParameterValue), 'appdb')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 30
+/bin/sh: 1: root: not found
+
+[2025-11-14 07:01:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 07:01:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'user'@'172.25.0.3' (using password: YES) in /var/www/html/worker.php:30
+Stack trace:
+#0 /var/www/html/worker.php(30): mysqli->__construct('db', 'user', Object(SensitiveParameterValue), 'appdb')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 30
+/bin/sh: 1: root: not found
+
+[2025-11-14 07:02:01 UTC] WORKER: Worker starting execution cycle.
+[2025-11-14 07:02:01 UTC] WORKER: Worker starting execution cycle.
+
+Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'user'@'172.25.0.3' (using password: YES) in /var/www/html/worker.php:30
+Stack trace:
+#0 /var/www/html/worker.php(30): mysqli->__construct('db', 'user', Object(SensitiveParameterValue), 'appdb')
+#1 {main}
+  thrown in /var/www/html/worker.php on line 30
